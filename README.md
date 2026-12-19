@@ -51,7 +51,14 @@ python src/others/draw_depass.py
 ## :book: Citation
 
 ``` bibtex
-TBD
+@inproceedings{shi2026localization,
+  title={Localization-Grounded Supervision: Revisiting Vanilla SFT of Large Vision-Language Models for Medical Image Analysis},
+  author={Shi, Yiming and Zhang, Hengyu and Chen, Jiawei and Yang, Shaoshuai and Chen, Xi and Zhu, Xun and Wang, Kaiwen and Li, Haolin and Zhao, Xiuheng and Zhang, Shuheng and others},
+  booktitle={International Conference on Medical Image Computing and Computer-Assisted Intervention},
+  pages={349--359},
+  year={2026},
+  organization={Springer}
+}
 ```
 
 ## :heart: Acknowledgements
